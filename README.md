@@ -9,7 +9,7 @@ Instead of relying on the heavy Azure Bot Framework (which requires Admin App Re
 ## Prerequisites
 
 1. **Vercel Account:** Linked to your personal GitHub account.
-2. **Plane API Key:** Generated from your Plane instance (`plane.agilitas.digital`).
+2. **Plane API Key:** Generated from your Plane instance.
 3. **NVIDIA NIM API Key:** To parse natural language chat messages using an LLM.
 
 ## Setup & Deployment Instructions
@@ -52,7 +52,7 @@ Go to your Vercel project settings -> Environment Variables, and add the followi
 
 ## Usage
 Go to the Teams channel where you installed the webhooks and type:
-- *"@Plane Create a ticket for the login bug in erp.agilitas.digital"*
+- *"@Plane Create a ticket for the login bug in ERP"*
 
-1. Vercel will immediately reply: *"Working on it... ⏳"*
+1. Vercel will immediately reply: *"Working on it..."*
 2. The LLM will parse the intent in the background, create the ticket in Plane, and drop a final success message into the channel via the Incoming Webhook.
